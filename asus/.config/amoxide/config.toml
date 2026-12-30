@@ -1,0 +1,10 @@
+[aliases]
+cd = "z"
+l = "eza -l"
+
+[shell]
+
+[logging]
+
+[update]
+check = true

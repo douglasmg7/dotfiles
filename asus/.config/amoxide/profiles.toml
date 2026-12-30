@@ -1,0 +1,15 @@
+[[profiles]]
+name = "overwrite"
+
+[profiles.aliases]
+l = "ls -l"
+
+[[profiles]]
+name = "nvim"
+
+[profiles.aliases]
+nvima = 'NVIM_APPNAME="nvim-astronvim" nvim'
+nvimc = 'NVIM_APPNAME="nvim-nvchad" nvim'
+nvimk = 'NVIM_APPNAME="nvim-kickstart" nvim'
+nviml = 'NVIM_APPNAME="nvim-lazyvim" nvim'
+v = "nvimc"

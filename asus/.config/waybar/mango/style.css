@@ -1,0 +1,120 @@
+* {
+    /* `otf-font-awesome` is required to be installed for icons */
+    font-family: FontAwesome, Roboto, Helvetica, Arial, sans-serif;
+    font-size: 20px;
+}
+
+window#waybar {
+    background-color: #005577;
+    border-bottom: 3px #005577;
+    color: #cccccc;
+}
+
+button {
+    /* Use box-shadow instead of border so the text isn't offset */
+    box-shadow: inset 0 -3px transparent;
+    /* Avoid rounded borders under each button name */
+    border: none;
+    border-radius: 0;
+}
+
+/* Base style: applies to OCCUPIED workspaces */
+#workspaces button {
+    color: #ededed;
+    /* Bright text for occupied tags */
+    background-color: #000;
+    padding: 0 8px;
+}
+
+/* Empty workspaces (overrides base style) */
+#workspaces button.empty {
+    color: #ededed;
+    /* Dimmed text for empty tags */
+    background-color: #000;
+}
+
+/* Occupied, NOT selected: dwm top-left corner square */
+#workspaces button:not(.empty) {
+    color: #eeeeee;
+    background-image: linear-gradient(#eeeeee, #eeeeee);
+    background-size: 5px 5px;
+    background-repeat: no-repeat;
+    background-position: 2px 2px;
+}
+
+/* Currently focused/active workspace (place last so it takes priority) */
+#workspaces button.active {
+    color: #ededed;
+    background-color: #005577;
+    font-weight: bold;
+}
+
+/* Urgent window on a tag */
+#workspaces button.urgent {
+    color: #ededed;
+    background-color: #f38ba8;
+}
+
+#custom-sep {
+    color: #ededed;
+    background-color: #000;
+    padding: 0 4px;
+}
+
+#custom-pipe {
+    color: #ededed;
+    background-color: #000;
+    padding: 0 1px;
+}
+
+#clock,
+#battery,
+#cpu,
+#memory,
+#temperature,
+#backlight,
+#network,
+#pulseaudio,
+#wireplumber,
+#custom-media {
+    padding: 0 10px;
+    color: #eee;
+    background-color: #000;
+}
+
+#window,
+#workspaces {
+    margin: 0 4px;
+}
+
+/* If workspaces is the leftmost module, omit left margin */
+.modules-left>widget:first-child>#workspaces {
+    margin-left: 0;
+}
+
+/* If workspaces is the rightmost module, omit right margin */
+.modules-right>widget:last-child>#workspaces {
+    margin-right: 0;
+}
+
+@keyframes blink {
+    to {
+        background-color: #cccccc;
+        color: #000000;
+    }
+}
+
+/* Using steps() instead of linear as a timing function to limit cpu usage */
+#battery.critical:not(.charging) {
+    background-color: #f53c3c;
+    color: #cccccc;
+    animation-name: blink;
+    animation-duration: 0.5s;
+    animation-timing-function: steps(12);
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+}
+
+#temperature.critical {
+    background-color: #eb4d4b;
+}

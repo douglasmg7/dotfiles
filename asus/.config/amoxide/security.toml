@@ -1,0 +1,6 @@
+tampered = []
+untrusted = []
+
+[[trusted]]
+path = "/home/douglasmg7/.aliases"
+hash = "3c84970b51dfc505fa27d1892be6735d33c0c4f5ec07bc81f636ec33a7abbff9"

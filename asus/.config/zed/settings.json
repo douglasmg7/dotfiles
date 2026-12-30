@@ -1,0 +1,109 @@
+// Zed settings
+//
+// For information on how to configure Zed, see the Zed
+// documentation: https://zed.dev/docs/configuring-zed
+//
+// To see all of Zed's default settings without changing your
+// custom settings, run `zed: open default settings` from the
+// command palette (cmd-shift-p / ctrl-shift-p)
+
+{
+    "tab_size": 4,
+    "hard_tabs": false,
+    "show_signature_help_after_edits": true,
+    "always_treat_brackets_as_autoclosed": false,
+    "show_wrap_guides": true,
+    "rounded_selection": true,
+    "selection_highlight": true,
+    "current_line_highlight": "gutter",
+    "unnecessary_code_fade": 0.5,
+    "cursor_shape": "bar",
+    "cursor_blink": true,
+    "cursor_animation": {
+        "enabled": false,
+    },
+    "markdown_preview": {
+        "open_markdown_files_in_preview": true,
+    },
+    "colorize_brackets": true,
+    "experimental.theme_overrides": {
+        "editor.document_highlight.bracket_background": "#00f0ff55",
+    },
+    "lsp_document_colors": "background",
+    "code_lens": "on",
+    "inlay_hints": {
+        "edit_debounce_ms": 600,
+        "show_background": true,
+        "enabled": true,
+    },
+    "completion_menu_item_kind": "symbol",
+    "completion_menu_scrollbar": "always",
+    "completions": {
+        "words_min_length": 1,
+    },
+    "show_whitespaces": "none",
+    "indent_guides": {
+        "coloring": "fixed",
+        "background_coloring": "disabled",
+        "active_line_width": 2,
+        "line_width": 2,
+        "enabled": true,
+    },
+    "toolbar": {
+        "breadcrumbs": true,
+    },
+    "minimap": {
+        "max_width_columns": 60,
+        "show": "always",
+    },
+    "scrollbar": {
+        "selected_symbol": true,
+        "selected_text": true,
+        "git_diff": true,
+        "cursors": true,
+        "show": "auto",
+    },
+    "gutter": {
+        "min_line_number_digits": 4,
+        "bookmarks": true,
+        "line_numbers": true,
+    },
+    "autoscroll_on_clicks": false,
+    "scroll_sensitivity": 1.0,
+    "mouse_wheel_zoom": true,
+    "cli_default_open_behavior": "existing_window",
+    "buffer_line_height": "standard",
+    "terminal": {
+        "scrollbar": {
+            "show": "auto",
+        },
+        "font_family": "JetBrainsMono Nerd Font",
+        "font_size": 16.0,
+    },
+    "format_on_save": "on",
+    "buffer_font_weight": 400.0,
+    "buffer_font_family": "Lilex Nerd Font",
+    "agent": {
+        "default_model": {
+            "provider": "ollama",
+            "model": "gemma3:270m",
+            "enable_thinking": false,
+        },
+        "favorite_models": [],
+        "model_parameters": [],
+    },
+    "vim_mode": false,
+    "base_keymap": "Zed",
+    "icon_theme": {
+        "mode": "light",
+        "light": "Zed (Default)",
+        "dark": "Zed (Default)",
+    },
+    "ui_font_size": 20.0,
+    "buffer_font_size": 16.0,
+    "theme": {
+        "mode": "dark",
+        "light": "One Light",
+        "dark": "Ayu Dark",
+    },
+}

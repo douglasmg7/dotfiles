@@ -1,0 +1,1 @@
+/home/douglasmg7/dotfiles/nvim/init.vim

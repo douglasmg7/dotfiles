@@ -1,0 +1,39 @@
+[font]
+size = 13
+
+[font.normal]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.italic]
+family = "JetBrainsMono Nerd Font"
+style = "Regular"
+
+[font.bold]
+family = "JetBrainsMono Nerd Font"
+style = "bold"
+
+[window]
+opacity = 1.0
+
+[window.padding]
+x = 7
+y = 0
+
+[scrolling]
+multiplier = 6
+
+[cursor]
+blink_interval = 500
+blink_timeout = 20
+
+[cursor.style]
+shape = 'underline'
+blinking = 'on'
+
+[keyboard]
+bindings = [
+{ key = "N", mods = "Control|Shift", action = "SpawnNewInstance" },
+# { key = "N", mods = "Control|Shift", action = "CreateNewWindow" },
+{ key = "L", mods = "Control|Shift", chars = "l" },
+]
