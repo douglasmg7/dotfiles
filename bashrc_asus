@@ -17,20 +17,22 @@ export PROMPT_COMMAND="history -a"
 [[ $- != *i* ]] && return
 
 alias ls='ls --color=auto'
-alias l='ls -la'
+# alias l='ls -la'
 alias ..='cd ..'
 alias ...='cd ../..'
 alias ....='cd ../../..'
 alias cdl='cdl() { cd "$1" && ls; }; cdl'
-alias mkcd='mkcd_alias() { mkdir -p "$1" && cd "$1"; }; mkcd_alias'
-alias nvima='NVIM_APPNAME="nvim-astronvim" nvim'
-alias nvimk='NVIM_APPNAME="nvim-kickstart" nvim'
-alias nviml='NVIM_APPNAME="nvim-lazyvim" nvim'
-alias nvimc='NVIM_APPNAME="nvim-nvchad" nvim'
-alias v='nvimc'
-alias cd=z
+# alias mkcd='mkcd_alias() { mkdir -p "$1" && cd "$1"; }; mkcd_alias'
+# alias nvima='NVIM_APPNAME="nvim-astronvim" nvim'
+# alias nvimk='NVIM_APPNAME="nvim-kickstart" nvim'
+# alias nviml='NVIM_APPNAME="nvim-lazyvim" nvim'
+# alias nvimc='NVIM_APPNAME="nvim-nvchad" nvim'
+# alias v='nvimc'
+# alias cd=z
 
-PS1='\[\e[32m\]\u@\h\[\e[m\]:\[\e[34m\]\w\n\$\[\e[m\] '
+PS1='\[\e[32m\]\u@\h\[\e[m\]:\[\e[34m\]\w\$\[\e[m\] '
+# PS1='\[\e[32m\]\u@\h\[\e[m\]:\[\e[34m\]\w\$\[\e[m\]n'
+# PS1='\[\e[32m\]\u@\h\[\e[m\]:\[\e[34m\]\w\n\$\[\e[m\] '
 # PS1='\[\e[32m\]\u@\h\[\e[m\]:\[\e[34m\]\w\$\[\e[m\] '
 # PS1='\u@\h \W\$ '
 # For use in ssh-agent.
@@ -74,14 +76,12 @@ export PATH=$PATH:~/.local/bin
 # Define editor used by yazi
 export EDITOR="env NVIM_APPNAME=nvim-nvchad nvim"
 
-# Set up fzf key bindings and fuzzy completion
-eval "$(fzf --bash)"
+# Added by Antigravity CLI installer
+export PATH="/home/douglasmg7/.local/bin:$PATH"
 
-# zoxide setup
+eval "$(fzf --bash)"
 eval "$(zoxide init bash)"
 eval "$(uv generate-shell-completion bash)"
 eval "$(uvx --generate-shell-completion bash)"
-
-
-# Added by Antigravity CLI installer
-export PATH="/home/douglasmg7/.local/bin:$PATH"
+eval "$(am init bash)"
+eval "$(starship init bash)"

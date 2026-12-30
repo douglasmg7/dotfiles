@@ -109,20 +109,12 @@ setopt complete_in_word # Allow completion from within a word/phrase.
 # For a full list of active aliases, run `alias`.
 #
 # Example aliases
-# alias zshconfig="mate ~/.zshrc"
-# alias ohmyzsh="mate ~/.oh-my-zsh"
-alias l="ls --color=auto -l"
 alias ls="ls --color=auto"
 alias ls='ls --color=auto'
-alias l='ls -la'
 alias ...='cd ../..'
 alias ....='cd ../../..'
 alias cdl='cdl() { cd "$1" && ls; }; cdl'
 alias mkcd='mkcd_alias() { mkdir -p "$1" && cd "$1"; }; mkcd_alias'
-alias nvima='NVIM_APPNAME="nvim-astronvim" nvim'
-alias nvimk='NVIM_APPNAME="nvim-kickstart" nvim'
-alias nviml='NVIM_APPNAME="nvim-lazyvim" nvim'
-alias nvimc='NVIM_APPNAME="nvim-nvchad" nvim'
 
 # Default editor (to use sudoedit).
 export EDITOR=nvim
@@ -138,8 +130,12 @@ HISTFILE="$HOME/.zsh_history"
 # ====== Golang ======
 export GOPATH="$HOME/code/golang"
 
-
-
-
 # Added by Antigravity CLI installer
 export PATH="/home/douglasmg7/.local/bin:$PATH"
+
+eval "$(am init zsh)"
+
+source <(fzf --zsh)
+eval "$(starship init zsh)"
+eval "$(zoxide init zsh)"
+
