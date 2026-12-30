@@ -1,11 +1,11 @@
 [global]
-
+# b
 exec_once = [
     "mako",
     "swaybg -i /home/douglasmg7/Pictures/wallpapers/cyberpunk-black-cat-rooftop.jpg -m fill",
     "waybar -c /home/douglasmg7/.config/waybar/mango/config.jsonc -s /home/douglasmg7/.config/waybar/mango/style.css",
     "wlsunset -l -20.1 -L -44.2 -T 6500 -t 5000",
-    "foot tmux"
+    "kitty tmux"
     # "wlsunset -l -20.1 -L -44.2 -T 6500 -t 4000"
 ]
 
@@ -200,7 +200,7 @@ overlay_color = 0x14a57cff
 "DMG_ENV" = "Sketch"
 
 [var]
-term = "foot"
+term = "kitty"
 
 [bind.default]
 

@@ -1,0 +1,2 @@
+# Make it obvious which shell this is.
+PS1='brush\$ '
